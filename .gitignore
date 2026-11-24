@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.parquet
+*.dcm
+*.nii
+*.nii.gz
+cohort/
+baseline_results/
+uncertainty_v1/
+quantile_v2/
+measurement_robustness_v3/
+threshold_sensitivity_v4/
+data/raw/
+*.pdf
+*.png
+*.zip
+.DS_Store

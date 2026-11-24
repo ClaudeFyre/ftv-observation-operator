@@ -1,0 +1,3 @@
+# Preserve byte-exact files: SHA-256 records in confirmation_v1/freeze.json
+# were computed on these exact bytes. Do not apply line-ending conversion.
+* -text

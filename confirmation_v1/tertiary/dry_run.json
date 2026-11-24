@@ -1,0 +1,197 @@
+{
+  "mode": "dry_run_development_v4_T3",
+  "max_abs_volume_diff_vs_v4": 7.105427357601002e-15,
+  "coverage_matches_v4": true,
+  "reproduction_pass": true,
+  "result": {
+    "visits": 120,
+    "analysed": 120,
+    "not_analysed": [],
+    "median_dice_source": 0.9975721000567783,
+    "dice_below_095": 8,
+    "mean_band_width": 0.31333693196344076,
+    "zero_flip_60": 11,
+    "zero_flip_80": 0,
+    "methods": {
+      "linear_quantile_cqr": {
+        "n": 120,
+        "coverage_source": 0.875,
+        "coverage_t60": 0.8083333333333333,
+        "coverage_t80": 0.875,
+        "band60_80_overlap": 0.8833333333333333,
+        "per_center": {
+          "AAB": {
+            "coverage_t60": 0.8571428571428571,
+            "coverage_t80": 0.8571428571428571,
+            "n": 7
+          },
+          "AAC": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 3
+          },
+          "AAE": {
+            "coverage_t60": 0.9230769230769231,
+            "coverage_t80": 0.9230769230769231,
+            "n": 13
+          },
+          "AAF": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 5
+          },
+          "AAG": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 2
+          },
+          "AAI": {
+            "coverage_t60": 0.7567567567567568,
+            "coverage_t80": 0.7837837837837838,
+            "n": 37
+          },
+          "AAK": {
+            "coverage_t60": 0.5833333333333334,
+            "coverage_t80": 0.9166666666666666,
+            "n": 12
+          },
+          "AAM": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 3
+          },
+          "AAO": {
+            "coverage_t60": 0.9,
+            "coverage_t80": 0.9,
+            "n": 10
+          },
+          "AAQ": {
+            "coverage_t60": 0.75,
+            "coverage_t80": 0.75,
+            "n": 4
+          },
+          "AAS": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 3
+          },
+          "AAT": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          },
+          "AAU": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          },
+          "AAV": {
+            "coverage_t60": 0.75,
+            "coverage_t80": 0.9166666666666666,
+            "n": 12
+          },
+          "AAW": {
+            "coverage_t60": 0.6666666666666666,
+            "coverage_t80": 0.8333333333333334,
+            "n": 6
+          },
+          "AAX": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          }
+        }
+      },
+      "bayesian_raw": {
+        "n": 120,
+        "coverage_source": 0.8666666666666667,
+        "coverage_t60": 0.8333333333333334,
+        "coverage_t80": 0.8916666666666667,
+        "band60_80_overlap": 0.9083333333333333,
+        "per_center": {
+          "AAB": {
+            "coverage_t60": 0.8571428571428571,
+            "coverage_t80": 0.8571428571428571,
+            "n": 7
+          },
+          "AAC": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 3
+          },
+          "AAE": {
+            "coverage_t60": 0.9230769230769231,
+            "coverage_t80": 0.9230769230769231,
+            "n": 13
+          },
+          "AAF": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 5
+          },
+          "AAG": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 2
+          },
+          "AAI": {
+            "coverage_t60": 0.8918918918918919,
+            "coverage_t80": 0.918918918918919,
+            "n": 37
+          },
+          "AAK": {
+            "coverage_t60": 0.5833333333333334,
+            "coverage_t80": 0.9166666666666666,
+            "n": 12
+          },
+          "AAM": {
+            "coverage_t60": 0.6666666666666666,
+            "coverage_t80": 0.6666666666666666,
+            "n": 3
+          },
+          "AAO": {
+            "coverage_t60": 0.8,
+            "coverage_t80": 0.8,
+            "n": 10
+          },
+          "AAQ": {
+            "coverage_t60": 0.75,
+            "coverage_t80": 0.75,
+            "n": 4
+          },
+          "AAS": {
+            "coverage_t60": 0.6666666666666666,
+            "coverage_t80": 0.6666666666666666,
+            "n": 3
+          },
+          "AAT": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          },
+          "AAU": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          },
+          "AAV": {
+            "coverage_t60": 0.75,
+            "coverage_t80": 0.8333333333333334,
+            "n": 12
+          },
+          "AAW": {
+            "coverage_t60": 0.8333333333333334,
+            "coverage_t80": 1.0,
+            "n": 6
+          },
+          "AAX": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 1.0,
+            "n": 1
+          }
+        }
+      }
+    }
+  },
+  "reserved_read": false
+}

@@ -1,0 +1,16 @@
+{
+  "version": "development_visit_pilot_v1",
+  "date": "2026-10-27",
+  "confirmation_target_fraction": 0.20,
+  "confirmation_center_count": 2,
+  "confirmation_min_center_n": 30,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "ridge_alphas": [0.01, 0.1, 1, 10, 100, 1000],
+  "bootstrap_centers": 2000,
+  "seed": 27102026,
+  "models": ["persistence", "one_change_continuation", "temporal_line", "baseline_ridge", "early_ridge_no_arm", "early_ridge_with_arm"],
+  "primary_diagnostic_contrasts": [["early_ridge_with_arm", "persistence"], ["early_ridge_with_arm", "baseline_ridge"]],
+  "confirmation_scoring": false,
+  "clinical_effect_claim": false
+}

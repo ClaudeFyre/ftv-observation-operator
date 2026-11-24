@@ -1,0 +1,168 @@
+{
+  "mode": "confirmation",
+  "info": {
+    "ridge_alpha": 100.0,
+    "n_proper": 408,
+    "n_calibration": 136,
+    "calibration_sites": [
+      "AAB",
+      "AAK",
+      "AAV"
+    ],
+    "n_test": 148
+  },
+  "statistics": {
+    "n": 148,
+    "primary": {
+      "contrast": "IS(linear_quantile_cqr) - IS(bayesian_raw)",
+      "mean_difference": -0.485835353387365,
+      "bootstrap95": [
+        -0.9182941404375609,
+        -0.12002383917306166
+      ],
+      "p_signflip": 0.016719832801671983
+    },
+    "S1": {
+      "a_only": 12,
+      "b_only": 0,
+      "p": 0.00048828125,
+      "coverage_cqr": 0.9662162162162162,
+      "ci_cqr": [
+        0.9229230115215985,
+        0.988941170759497
+      ],
+      "coverage_bayes": 0.8851351351351351,
+      "ci_bayes": [
+        0.822468639906497,
+        0.9316445931228631
+      ],
+      "p_holm": 0.00146484375
+    },
+    "S2": {
+      "a_only": 10,
+      "b_only": 0,
+      "p": 0.001953125,
+      "n": 39,
+      "coverage_cqr": 0.9230769230769231,
+      "coverage_bayes": 0.6666666666666666,
+      "p_holm": 0.00390625
+    },
+    "S3": {
+      "mean_abs_error_difference_early_minus_baseline": -0.036030778446517274,
+      "bootstrap95": [
+        -0.06628138549162785,
+        -0.004025856077678143
+      ],
+      "p": 0.027149728502714972,
+      "p_holm": 0.027149728502714972
+    },
+    "S4": {
+      "n": 6,
+      "mean_difference": -0.3645651725345384
+    },
+    "all_methods": [
+      {
+        "method": "bayesian_raw",
+        "coverage": 0.8851351351351351,
+        "mean_width": 1.7621603410565105,
+        "interval_score": 2.6534050142158847,
+        "mae": 0.4930373795961603
+      },
+      {
+        "method": "bayesian_scaled_calibrated",
+        "coverage": 0.9594594594594594,
+        "mean_width": 2.3483487544441908,
+        "interval_score": 2.6307679465153386,
+        "mae": 0.4930373795961603
+      },
+      {
+        "method": "hist_quantile_cqr",
+        "coverage": 0.9594594594594594,
+        "mean_width": 1.9589185759569336,
+        "interval_score": 2.326264996532263,
+        "mae": 0.45504227245635215
+      },
+      {
+        "method": "hist_quantile_raw",
+        "coverage": 0.918918918918919,
+        "mean_width": 1.7360528989789354,
+        "interval_score": 2.3661504793013526,
+        "mae": 0.45504227245635215
+      },
+      {
+        "method": "linear_quantile_cqr",
+        "coverage": 0.9662162162162162,
+        "mean_width": 1.9526572180909756,
+        "interval_score": 2.16756966082852,
+        "mae": 0.4933462805100635
+      },
+      {
+        "method": "linear_quantile_raw",
+        "coverage": 0.9256756756756757,
+        "mean_width": 1.9097123842484003,
+        "interval_score": 2.1497907782834886,
+        "mae": 0.4933462805100635
+      },
+      {
+        "method": "ols_student_predictive",
+        "coverage": 0.8783783783783784,
+        "mean_width": 1.7848648834516494,
+        "interval_score": 2.6015304329718028,
+        "mae": 0.5015335005855694
+      },
+      {
+        "method": "ridge_constant_calibrated",
+        "coverage": 0.9594594594594594,
+        "mean_width": 2.464990973730425,
+        "interval_score": 2.769608413522592,
+        "mae": 0.4937002957060391
+      },
+      {
+        "method": "ridge_scaled_calibrated",
+        "coverage": 0.9662162162162162,
+        "mean_width": 1.917291911797042,
+        "interval_score": 2.1153035194072203,
+        "mae": 0.4937002957060391
+      }
+    ],
+    "per_center": [
+      {
+        "site_id": "AAA",
+        "method": "bayesian_raw",
+        "n": 32,
+        "coverage": 0.9375,
+        "interval_score": 2.138745859551961
+      },
+      {
+        "site_id": "AAA",
+        "method": "linear_quantile_cqr",
+        "n": 32,
+        "coverage": 1.0,
+        "interval_score": 1.9216976978921094
+      },
+      {
+        "site_id": "AAN",
+        "method": "bayesian_raw",
+        "n": 116,
+        "coverage": 0.8706896551724138,
+        "interval_score": 2.7953799534335193
+      },
+      {
+        "site_id": "AAN",
+        "method": "linear_quantile_cqr",
+        "n": 116,
+        "coverage": 0.9568965517241379,
+        "interval_score": 2.235396409224771
+      }
+    ],
+    "aurc": {
+      "learned_scale": 0.3589341518124797,
+      "early_volume": 0.3582141069972352,
+      "full_mae": 0.4937002957060391
+    },
+    "T3_zero_coverage": {
+      "linear_quantile_cqr": 1.0,
+      "bayesian_raw": 1.0
+    }
+  }
+}

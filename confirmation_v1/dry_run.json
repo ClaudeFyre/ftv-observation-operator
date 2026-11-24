@@ -1,0 +1,160 @@
+{
+  "mode": "dry_run_development_fold0",
+  "info": {
+    "ridge_alpha": 10.0,
+    "n_proper": 293,
+    "n_calibration": 97,
+    "calibration_sites": [
+      "AAC",
+      "AAE",
+      "AAF"
+    ],
+    "n_test": 154
+  },
+  "max_abs_diff_intervals_vs_frozen": 4.440892098500626e-16,
+  "max_abs_diff_points_vs_frozen": 4.440892098500626e-16,
+  "reproduction_pass": true,
+  "statistics_exercise": {
+    "n": 154,
+    "primary": {
+      "contrast": "IS(linear_quantile_cqr) - IS(bayesian_raw)",
+      "mean_difference": -0.3235811958763374,
+      "bootstrap95": [
+        -0.6252810867934703,
+        -0.0859440570598982
+      ],
+      "p_signflip": 0.005459945400545995
+    },
+    "S1": {
+      "a_only": 6,
+      "b_only": 10,
+      "p": 0.454498291015625,
+      "coverage_cqr": 0.922077922077922,
+      "ci_cqr": [
+        0.8678420834460217,
+        0.9590890126462379
+      ],
+      "coverage_bayes": 0.948051948051948,
+      "ci_bayes": [
+        0.9002092322564991,
+        0.9773086776687551
+      ],
+      "p_holm": 0.454498291015625
+    },
+    "S2": {
+      "a_only": 6,
+      "b_only": 0,
+      "p": 0.03125,
+      "n": 32,
+      "coverage_cqr": 0.96875,
+      "coverage_bayes": 0.78125,
+      "p_holm": 0.125
+    },
+    "S3": {
+      "mean_abs_error_difference_early_minus_baseline": -0.04658549821974286,
+      "bootstrap95": [
+        -0.09335607875559312,
+        0.00285063512096476
+      ],
+      "p": 0.05301946980530195,
+      "p_holm": 0.15905840941590585
+    },
+    "S4": {
+      "n": 13,
+      "mean_difference": -0.3119588673122563,
+      "p": 0.07448925510744893,
+      "p_holm": 0.15905840941590585
+    },
+    "all_methods": [
+      {
+        "method": "bayesian_raw",
+        "coverage": 0.948051948051948,
+        "mean_width": 1.8975236320660502,
+        "interval_score": 2.382058459582681,
+        "mae": 0.4658916174157782
+      },
+      {
+        "method": "bayesian_scaled_calibrated",
+        "coverage": 0.8246753246753247,
+        "mean_width": 1.4457356569558881,
+        "interval_score": 2.738965855588959,
+        "mae": 0.4658916174157782
+      },
+      {
+        "method": "hist_quantile_cqr",
+        "coverage": 0.8506493506493507,
+        "mean_width": 1.644284966740966,
+        "interval_score": 2.3897844757584332,
+        "mae": 0.46588975040634595
+      },
+      {
+        "method": "hist_quantile_raw",
+        "coverage": 0.7207792207792207,
+        "mean_width": 1.5641317932121728,
+        "interval_score": 2.500568807447501,
+        "mae": 0.46588975040634595
+      },
+      {
+        "method": "linear_quantile_cqr",
+        "coverage": 0.922077922077922,
+        "mean_width": 1.8088314196451531,
+        "interval_score": 2.0584772637063433,
+        "mae": 0.4298823741804066
+      },
+      {
+        "method": "linear_quantile_raw",
+        "coverage": 0.922077922077922,
+        "mean_width": 1.8088314196451531,
+        "interval_score": 2.0584772637063433,
+        "mae": 0.4298823741804066
+      },
+      {
+        "method": "ols_student_predictive",
+        "coverage": 0.935064935064935,
+        "mean_width": 1.8857852769503678,
+        "interval_score": 2.3936528732702027,
+        "mae": 0.4723268929562072
+      },
+      {
+        "method": "ridge_constant_calibrated",
+        "coverage": 0.8181818181818182,
+        "mean_width": 1.4319869133010257,
+        "interval_score": 2.7687111027315936,
+        "mae": 0.46593702518637214
+      },
+      {
+        "method": "ridge_scaled_calibrated",
+        "coverage": 0.8636363636363636,
+        "mean_width": 1.4606728627751415,
+        "interval_score": 2.0347728964719733,
+        "mae": 0.46593702518637214
+      }
+    ],
+    "per_center": [
+      {
+        "site_id": "AAI",
+        "method": "bayesian_raw",
+        "n": 154,
+        "coverage": 0.948051948051948,
+        "interval_score": 2.382058459582681
+      },
+      {
+        "site_id": "AAI",
+        "method": "linear_quantile_cqr",
+        "n": 154,
+        "coverage": 0.922077922077922,
+        "interval_score": 2.0584772637063433
+      }
+    ],
+    "aurc": {
+      "learned_scale": 0.32314425342276876,
+      "early_volume": 0.3265997806345199,
+      "full_mae": 0.46593702518637214
+    },
+    "T3_zero_coverage": {
+      "linear_quantile_cqr": 0.6153846153846154,
+      "bayesian_raw": 1.0
+    }
+  },
+  "reserved_read": false
+}

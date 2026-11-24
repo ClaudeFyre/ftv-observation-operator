@@ -1,0 +1,53 @@
+{
+  "mode": "confirmation_tertiary",
+  "result": {
+    "visits": 148,
+    "analysed": 148,
+    "not_analysed": [],
+    "median_dice_source": 0.9956220705590049,
+    "dice_below_095": 18,
+    "mean_band_width": 0.3464429865109327,
+    "zero_flip_60": 6,
+    "zero_flip_80": 5,
+    "methods": {
+      "linear_quantile_cqr": {
+        "n": 148,
+        "coverage_source": 0.9662162162162162,
+        "coverage_t60": 0.9459459459459459,
+        "coverage_t80": 0.9662162162162162,
+        "band60_80_overlap": 0.9797297297297297,
+        "per_center": {
+          "AAA": {
+            "coverage_t60": 1.0,
+            "coverage_t80": 0.96875,
+            "n": 32
+          },
+          "AAN": {
+            "coverage_t60": 0.9310344827586207,
+            "coverage_t80": 0.9655172413793104,
+            "n": 116
+          }
+        }
+      },
+      "bayesian_raw": {
+        "n": 148,
+        "coverage_source": 0.8851351351351351,
+        "coverage_t60": 0.8783783783783784,
+        "coverage_t80": 0.8986486486486487,
+        "band60_80_overlap": 0.9527027027027027,
+        "per_center": {
+          "AAA": {
+            "coverage_t60": 0.90625,
+            "coverage_t80": 0.9375,
+            "n": 32
+          },
+          "AAN": {
+            "coverage_t60": 0.8706896551724138,
+            "coverage_t80": 0.8879310344827587,
+            "n": 116
+          }
+        }
+      }
+    }
+  }
+}

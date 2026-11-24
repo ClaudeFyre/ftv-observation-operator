@@ -1,0 +1,28 @@
+{
+  "config_sha256": "e478f4bac8aec6eb518d6b4fe09e1eeb423b8111d01d629825f06bda89a8f3ad",
+  "clinical_data_used": false,
+  "examples": {
+    "unchanged_exposure": {
+      "direct_feasible_LP": [
+        -0.94,
+        -0.74
+      ],
+      "profiled_loss_interval": [
+        -0.9399999999999996,
+        -0.7400000000000003
+      ],
+      "maximum_endpoint_difference": 3.3306690738754696e-16
+    },
+    "changed_exposure": {
+      "direct_feasible_LP": [
+        -0.705,
+        0.07500000000000018
+      ],
+      "profiled_loss_interval": [
+        -0.704999999999963,
+        0.07499999999999145
+      ],
+      "maximum_endpoint_difference": 3.697042672001771e-14
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "purpose": "Deterministic numerical verification of prediction-set endpoint equivalence; no patient modeling or novelty claim",
+  "observation_time_days": 21.0,
+  "observed_log_change": -0.42,
+  "gaussian_sd_log_change": 0.05,
+  "scaled_loss_tolerance": 1.0,
+  "parameter_bounds": [[0.0, 0.06], [0.0, 0.10]],
+  "history_design": [21.0, -21.0],
+  "future_designs": {"unchanged_exposure": [42.0, -42.0], "changed_exposure": [42.0, -31.5]},
+  "endpoint_tolerance": 1e-7
+}

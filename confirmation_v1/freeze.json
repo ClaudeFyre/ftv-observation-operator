@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-11-07T23:43:02+00:00",
+  "protocol": "CONFIRMATION_PROTOCOL_V1_FROZEN_2026-11-08.md",
+  "approval": "Author team approved primary comparison 2026-11-07; tertiary analysis and freezing 2026-11-08",
+  "hashes": {
+    "CONFIRMATION_PROTOCOL_V1_FROZEN_2026-11-08.md": "535d66f9b57fa6bdb79db23d909bc796634bab72e0bae32feb6825aeef0038f1",
+    "run_confirmation_v1.py": "49d6932eb8d35360ea4ef4a80a5417dc94741e73c633cc49eafef232c0d3f2e3",
+    "uq_methods_v1.py": "0bf79fac6146204e29dccc93e522e2912c70d1b060e2a2a20791b4c75292cfc8",
+    "run_quantile_comparators_v2.py": "103d629e4d3fefe985756087ce31f9b032329a2d079c2328bf8e0fb9f3f3797c",
+    "run_baselines.py": "cdcf213dfb7fa6eaafa7a8fc94fff8b93028a8dd667cb01b41c26a997531d61b",
+    "uncertainty_config_v1.json": "68a65bbf0f64654808ed319d280bd9c6a016277cc916843cef22105ac137050b",
+    "pilot_config.json": "2f9036e1e29ccddb480a0b13dd18a8075054b84f47482255bb51990c323fe69b",
+    "baseline_results/partition_manifest.csv": "5ea791be2051981061f71903eda3c22d8a76448a351e53e5752911ca04ed11b6",
+    "cohort/patients.parquet": "1d5a9311e8c00292d44a4ab6144ff0270999b374db393e3b61335c0cdeefbf39",
+    "baseline_results/development_oof_predictions.csv": "9577bea2c8cb59d3d7c49cae6bcd2698c5ff74d5ca04bbc68b41b765669aeb42",
+    "cohort/visits.csv": "68afa36e2c4bc965d8bdf5a7fef43dc3cf853d99aaf50e33ce462a0267251833",
+    "fetch_confirmation_tertiary_v1.py": "f2793b363788f820e3a48aea92695b53af02ee6a6ef2638539b881d3e6956b70",
+    "fetch_threshold_sensitivity_v4.py": "64da015de6017bb274eff8569f9341220d8a1e05c0ae962249ace8a1239219bc",
+    "run_confirmation_tertiary_v1.py": "8665392d39b96afb4d1a03009c992d2da64b8c099f3fd51d8cdafe207bc16799",
+    "run_threshold_sensitivity_v4.py": "c3963b98184aa5058b9c4df061e0e0ac0e50bdbbf4cedfc715f1d3299486d97d",
+    "confirmation_v1/dry_run.json": "3052a5fb8967c5278e44893d595b26330f3f5c3992c31de59ae59c89c5b70638",
+    "confirmation_v1/tertiary/dry_run.json": "e412b9fa4aa02964a4a644213f701335502bf1b5ad983d6ddc9d54cf843e322b"
+  },
+  "environment": {
+    "python": "3.12.9",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scipy": "1.16.2",
+    "sklearn": "1.7.2",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "output_whitelist": [
+    "confirmation_v1/confirmation_result.json",
+    "confirmation_v1/confirmation_rows.csv",
+    "confirmation_v1/confirmation_points.csv",
+    "confirmation_v1/tertiary/reserved_t3_visits.json",
+    "confirmation_v1/tertiary/retrieval_manifest.json",
+    "confirmation_v1/tertiary/tertiary_per_visit.csv",
+    "confirmation_v1/tertiary/tertiary_result.json"
+  ],
+  "reserved_outcomes_read_before_freeze": false
+}
