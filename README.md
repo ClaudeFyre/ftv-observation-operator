@@ -1,9 +1,3 @@
-# FTV Observation Operator
-
-Analysis code accompanying the manuscript *Making the Observation Operator Explicit: Reproducible Functional Tumor Volume and Calibrated Cross-Center Forecasts in Breast MRI*, prepared for the IEEE Transactions on Biomedical Engineering Special Issue on **Digital Twins, Simulation-Based AI, and Medical World Models**.
-
-The study converts the functional tumor volume (FTV) measurement in I-SPY2 / ACRIN 6698 from a fixed imaging label into an explicit, re-computable **observation operator**, and asks whether the calibration of interval forecasts survives plausible changes to that operator. A pre-specified study design compares nine interval systems in center-grouped development data and confirms the primary comparison **once** in two reserved centers after the protocol text, code, inputs and software versions were hash-frozen.
-
 ## Scope of this repository
 
 **Included**
